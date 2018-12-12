@@ -6,7 +6,7 @@ Estaremos atualizando essa página durante todo o processo da POC.
 ## Informações importantes
 
 
-* **Nos informem o quanto antes os dados de acesso via SSH das máquinas virtuais para realizamos o acompanhamento.**
+* **Nos informem o quanto antes os dados de acesso via SSH das máquinas virtuais para realizarmos o acompanhamento.**
 
 * Recomendamos que mantenham o watch no repositório, caso alguma correção no gerador seja necessária, ter o watch ativo permite acompanhar as alterações realizadas de forma mais eficiente.
 
