@@ -55,16 +55,16 @@ Estamos disponiveis para corrigir bugs e dar as orientações necessárias, mas 
 
 Não definimos escopo, as empresas estão livres para criar as analises que acharem mais interessantes.
 
-## Changes
+# Changes
 
-- Quarta feira, dia 12/12/2018 13:30 PM
+Quarta feira, dia 12/12/2018 13:30 PM
 
 * Possibilidade de configuração sobre o que é executado ao startar aplicação, via variáveis de ambiente. 
  Foram criadas 3 variáveis de ambiente, onde cada uma, executa uma operação independente. Por padrão, todas são True. Variáveis: RUN_INSERTS_POSTGRES=True; RUN_INSERTS_MONGO=True; RUN_PUBLISHER=True;
 
 * Criado streaming do postgres
 
-- Segunda feira, 17/12/2018 15:43
+Segunda feira, 17/12/2018 15:43
 
 * Reduzida pela metade a quantidade de dados estáticos gerados;
 * Resolvido bug da geração "streaming" do postgres 
